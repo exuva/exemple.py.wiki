@@ -1,5 +1,5 @@
 
-# Comment installer le programme python sur une |CASIO 90+E| & |CASIO 35+E II|
+# Programme python sur |CASIO 90+E| & |CASIO 35+E II|
 
 ## Si vous n'avez pas python
 Suivez le guide d'installation sur le site officiel de casio en fonction de votre calculatrice:
